@@ -1,0 +1,8 @@
+# Redirect www to non-www
+https://www.akgservices.tg/* https://akgservices.tg/:splat 301!
+
+# Redirect HTTP to HTTPS
+http://akgservices.tg/* https://akgservices.tg/:splat 301!
+
+# SPA fallback for client-side routing
+/*    /index.html   200
